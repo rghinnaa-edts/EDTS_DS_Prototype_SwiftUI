@@ -71,7 +71,13 @@ struct ContentView: View {
                     tint: .redEDTS
                 ) {
                     ComponentListView(title: "General Components", items: [
-                        ComponentItem(name: "Alertbox", destination: AnyView(AlertboxView()))
+                        ComponentItem(name: "Alertbox", destination: AnyView(AlertboxView())),
+                        ComponentItem(name: "Badge", destination: AnyView(BadgeView())),
+                        ComponentItem(name: "Coachmark", destination: AnyView(CoachmarkView())),
+                        ComponentItem(name: "Dialog", destination: AnyView(DialogView())),
+                        ComponentItem(name: "Ribbon", destination: AnyView(RibbonView())),
+                        ComponentItem(name: "Skeleton", destination: AnyView(SkeletonView())),
+                        ComponentItem(name: "Toggle", destination: AnyView(ToggleView()))
                     ])
                 }
 
