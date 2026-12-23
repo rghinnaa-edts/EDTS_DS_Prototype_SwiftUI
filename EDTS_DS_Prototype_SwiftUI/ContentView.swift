@@ -74,13 +74,25 @@ struct ContentView: View {
                         ComponentItem(name: "Alertbox", destination: AnyView(AlertboxView())),
                         ComponentItem(name: "Badge", destination: AnyView(BadgeView())),
                         ComponentItem(name: "Button", destination: AnyView(ButtonView())),
-                        ComponentItem(name: "ButtonIcon", destination: AnyView(ButtonIconView())),
+                        ComponentItem(name: "Button Icon", destination: AnyView(ButtonIconView())),
                         ComponentItem(name: "Checkbox", destination: AnyView(CheckboxView())),
+                        ComponentItem(name: "Checkbox Group", destination: AnyView(CheckboxGroupView())),
+                        ComponentItem(name: "Chip", destination: AnyView(ChipView())),
+                        ComponentItem(name: "Chip Group", destination: AnyView(ChipGroupView())),
+                        ComponentItem(name: "Circular Loading", destination: AnyView(CircularLoadingView())),
                         ComponentItem(name: "Coachmark", destination: AnyView(CoachmarkView())),
                         ComponentItem(name: "Dialog", destination: AnyView(DialogView())),
+                        ComponentItem(name: "Progress Tracker", destination: AnyView(ProgressTrackerView())),
+                        ComponentItem(name: "Radio Button", destination: AnyView(RadioButtonView())),
+                        ComponentItem(name: "Radio Group", destination: AnyView(RadioGroupView())),
                         ComponentItem(name: "Ribbon", destination: AnyView(RibbonView())),
+                        ComponentItem(name: "Signifier", destination: AnyView(SignifierView())),
                         ComponentItem(name: "Skeleton", destination: AnyView(SkeletonView())),
-                        ComponentItem(name: "Toggle", destination: AnyView(ToggleView()))
+                        ComponentItem(name: "Toast", destination: AnyView(ToastView())),
+                        ComponentItem(name: "Toggle", destination: AnyView(ToggleView())),
+                        ComponentItem(name: "Tray", destination: AnyView(TrayView())),
+                        
+                        ComponentItem(name: "Card My Coupon", destination: AnyView(CardMyCouponView()))
                     ])
                 }
 

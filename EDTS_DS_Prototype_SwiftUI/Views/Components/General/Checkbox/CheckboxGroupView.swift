@@ -68,7 +68,7 @@ private struct CheckboxGroupConfig: Equatable {
     var verticalSpacing: Double = 8
 
     // Checkbox: variant
-    var checkboxState: EDTSCheckboxState = .default
+    var checkboxState: EDTSSelectionState = .default
     var checkboxType: EDTSCheckboxType = .checked
 
     // Checkbox: title
@@ -123,7 +123,7 @@ private struct CheckboxGroupConfig: Equatable {
         }
     }
 
-    var resolvedDisplayMode: CheckboxGroupDisplayMode {
+    var resolvedDisplayMode: EDTSSelectionDisplayMode {
         switch displayMode {
         case .vertical: return .vertical
         case .horizontal: return .horizontal
@@ -134,7 +134,7 @@ private struct CheckboxGroupConfig: Equatable {
 
 private let groupDisplayModeOptions = GroupDisplayModeOption.allCases
 
-private let groupStateOptions: [(title: String, value: EDTSCheckboxState)] = [
+private let groupStateOptions: [(title: String, value: EDTSSelectionState)] = [
     ("Default", .default),
     ("Disabled", .disabled)
 ]

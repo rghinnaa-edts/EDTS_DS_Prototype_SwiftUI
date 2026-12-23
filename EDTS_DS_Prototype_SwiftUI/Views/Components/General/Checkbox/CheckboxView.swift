@@ -57,7 +57,7 @@ private func sampleAttributed(_ text: String, boldWord: String) -> AttributedStr
 
 private struct CheckboxConfig: Equatable {
     var product: CheckboxProduct
-    var state: EDTSCheckboxState = .default
+    var state: EDTSSelectionState = .default
     var type: EDTSCheckboxType = .checked
 
     // Title
@@ -113,7 +113,7 @@ private struct CheckboxConfig: Equatable {
     }
 }
 
-private let checkboxStateOptions: [(title: String, value: EDTSCheckboxState)] = [
+private let checkboxStateOptions: [(title: String, value: EDTSSelectionState)] = [
     ("Default", .default),
     ("Disabled", .disabled)
 ]
