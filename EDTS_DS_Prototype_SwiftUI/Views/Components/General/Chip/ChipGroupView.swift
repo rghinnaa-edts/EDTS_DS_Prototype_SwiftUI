@@ -160,7 +160,7 @@ private struct ChipGroupConfig: Equatable {
         }
     }
 
-    var resolvedDisplayMode: ChipGroupDisplayMode {
+    var resolvedDisplayMode: EDTSSelectionDisplayMode {
         switch displayMode {
         case .vertical: return .vertical
         case .horizontal: return .horizontal

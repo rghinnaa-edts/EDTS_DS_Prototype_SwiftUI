@@ -510,12 +510,10 @@ private struct ToastConfigTray: View {
             ToastOptionalSlider(title: "Radius", value: $config.shadowRadius, range: 0...30, fallback: 4)
 
             ConfigureToggle("Custom Offset", isOn: $config.useCustomShadowOffset)
-            Group {
+            if config.useCustomShadowOffset {
                 ConfigureSlider("Offset X", value: $config.shadowOffsetX, range: -20...20)
                 ConfigureSlider("Offset Y", value: $config.shadowOffsetY, range: -20...20)
             }
-            .disabled(!config.useCustomShadowOffset)
-            .opacity(config.useCustomShadowOffset ? 1 : 0.4)
 
             ConfigureColorRow("Shadow Color", selection: $config.shadowColor)
         }

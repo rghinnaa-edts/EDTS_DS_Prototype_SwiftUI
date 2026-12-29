@@ -93,7 +93,9 @@ private let loadingLineCapOptions: [(title: String, value: CGLineCap)] = [
 private let loadingOrientationOptions: [(title: String, value: EDTSGradientOrientation?)] = [
     ("Default", nil),
     ("Horizontal", .horizontal),
-    ("Diagonal Up", .diagonalUp)
+    ("Vertical", .vertical),
+    ("Diagonal Up", .diagonalUp),
+    ("Diagonal Down", .diagonalDown)
 ]
 
 // MARK: - Screen

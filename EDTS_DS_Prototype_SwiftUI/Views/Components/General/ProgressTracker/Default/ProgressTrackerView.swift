@@ -162,7 +162,9 @@ private let trackerAnimationOptions: [(title: String, value: EDTSIntermittentAni
 private let trackerOrientationOptions: [(title: String, value: EDTSGradientOrientation?)] = [
     ("Default", nil),
     ("Horizontal", .horizontal),
-    ("Diagonal Up", .diagonalUp)
+    ("Vertical", .vertical),
+    ("Diagonal Up", .diagonalUp),
+    ("Diagonal Down", .diagonalDown)
 ]
 
 private let trackerBadgeWeightOptions: [(title: String, value: Font.Weight)] = [
@@ -548,12 +550,10 @@ private struct TrackerConfigTray: View {
             TrackerOptionalSlider(title: "Radius", value: $config.trackInnerShadowRadius, range: 0...20, fallback: 2)
 
             ConfigureToggle("Custom Offset", isOn: $config.useCustomInnerShadowOffset)
-            Group {
+            if config.useCustomInnerShadowOffset {
                 ConfigureSlider("Offset X", value: $config.trackInnerShadowOffsetX, range: -10...10)
                 ConfigureSlider("Offset Y", value: $config.trackInnerShadowOffsetY, range: -10...10)
             }
-            .disabled(!config.useCustomInnerShadowOffset)
-            .opacity(config.useCustomInnerShadowOffset ? 1 : 0.4)
 
             ConfigureColorRow("Color (default black)", selection: $config.trackInnerShadowColor)
         }

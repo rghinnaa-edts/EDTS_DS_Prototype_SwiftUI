@@ -83,8 +83,8 @@ private struct SignifierConfig: Equatable {
     var borderColor: Color? = nil
 
     // Padding
-    var paddingTop: Double? = nil
-    var paddingBottom: Double? = nil
+    var paddingTop: Double = 1
+    var paddingBottom: Double = 1
     var paddingLeading: Double = 2
     var paddingTrailing: Double = 2
 
@@ -349,8 +349,8 @@ private struct SignifierConfigTray: View {
     @ViewBuilder
     private var paddingSection: some View {
         ConfigureSection("Padding") {
-            SignifierOptionalSlider(title: "Top", value: $config.paddingTop, range: 0...16, fallback: 1)
-            SignifierOptionalSlider(title: "Bottom", value: $config.paddingBottom, range: 0...16, fallback: 1)
+            ConfigureSlider("Top", value: $config.paddingTop, range: 0...16)
+            ConfigureSlider("Bottom", value: $config.paddingBottom, range: 0...16)
             ConfigureSlider("Leading", value: $config.paddingLeading, range: 0...16)
             ConfigureSlider("Trailing", value: $config.paddingTrailing, range: 0...16)
         }

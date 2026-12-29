@@ -28,24 +28,21 @@ private enum CouponProduct: String, CaseIterable, Identifiable {
     }
 }
 
-/// The card's init defaults titleFontStyle / descFontStyle to non-nil fonts, and
-/// name / size / weight are only used when the style is nil, hence the `.custom` option.
+/// "Default" passes nil, so the card uses name / size / weight.
 private enum CouponFontStyleOption: String, CaseIterable {
     case libraryDefault = "Default"
     case title = "Title"
     case headline = "Headline"
     case body = "Body"
     case caption = "Caption"
-    case custom = "None (name/size/weight)"
 
-    func resolved(default defaultFont: Font) -> Font? {
+    var font: Font? {
         switch self {
-        case .libraryDefault: return defaultFont
+        case .libraryDefault: return nil
         case .title: return .title
         case .headline: return .headline
         case .body: return .body
         case .caption: return .caption
-        case .custom: return nil
         }
     }
 }
@@ -214,7 +211,7 @@ struct CardMyCouponView: View {
             titleAttributed: config.useTitleAttributed
                 ? sampleCouponAttributed("Attributed Title", boldWord: "Title") : nil,
             titleColor: config.titleColor,
-            titleFontStyle: config.titleFontStyle.resolved(default: EDTSFont.Klik.B2.Semibold.font),
+            titleFontStyle: config.titleFontStyle.font,
             titleFontName: config.titleFontName,
             titleFontSize: config.titleFontSize.map { CGFloat($0) },
             titleFontWeight: config.titleFontWeight,
@@ -222,7 +219,7 @@ struct CardMyCouponView: View {
             descAttributed: config.useDescAttributed
                 ? sampleCouponAttributed("Attributed description", boldWord: "description") : nil,
             descColor: config.descColor,
-            descFontStyle: config.descFontStyle.resolved(default: EDTSFont.Klik.B3.Regular.font),
+            descFontStyle: config.descFontStyle.font,
             descFontName: config.descFontName,
             descFontSize: config.descFontSize.map { CGFloat($0) },
             descFontWeight: config.descFontWeight,
@@ -297,7 +294,7 @@ private struct CouponFontControls: View {
     let sizeFallback: Double
 
     var body: some View {
-        ConfigureCaption("Font Style (name, size & weight only apply with \"None\")")
+        ConfigureCaption("Font Style (name, size & weight only apply with \"Default\")")
         ConfigureChipRow(
             CouponFontStyleOption.allCases,
             title: { $0.rawValue },

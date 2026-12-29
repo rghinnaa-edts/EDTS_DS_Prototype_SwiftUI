@@ -105,7 +105,7 @@ private struct CheckboxConfig: Equatable {
     // Padding
     var paddingTop: Double = 0
     var paddingBottom: Double = 0
-    var paddingLeading: Double? = nil
+    var paddingLeading: Double = 2
     var paddingTrailing: Double = 0
 
     init() {
@@ -465,12 +465,7 @@ private struct CheckboxConfigTray: View {
         ConfigureSection("Padding") {
             ConfigureSlider("Top", value: $config.paddingTop, range: 0...48)
             ConfigureSlider("Bottom", value: $config.paddingBottom, range: 0...48)
-            CheckboxOptionalSlider(
-                title: "Leading",
-                value: $config.paddingLeading,
-                range: 0...48,
-                fallback: 2
-            )
+            ConfigureSlider("Leading", value: $config.paddingLeading, range: 0...48)
             ConfigureSlider("Trailing", value: $config.paddingTrailing, range: 0...48)
         }
     }
