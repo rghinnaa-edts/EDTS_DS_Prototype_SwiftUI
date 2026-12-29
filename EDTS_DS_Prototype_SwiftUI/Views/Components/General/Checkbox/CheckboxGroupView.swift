@@ -214,7 +214,6 @@ struct CheckboxGroupView: View {
         }
     }
 
-    /// Applies every style property that EDTSCheckboxGroup lets callers change on each checkbox.
     private func applyStyle(to checkbox: inout EDTSCheckbox) {
         checkbox.checkboxState = config.checkboxState
         checkbox.checkboxType = config.checkboxType
@@ -249,7 +248,6 @@ struct CheckboxGroupView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct GroupOptionalSlider: View {
 
     let title: String

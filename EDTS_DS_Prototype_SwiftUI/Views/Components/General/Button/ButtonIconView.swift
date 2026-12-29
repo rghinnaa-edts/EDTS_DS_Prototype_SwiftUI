@@ -34,7 +34,7 @@ private struct ButtonIconConfig: Equatable {
     var size: BtnSize = .large
     var state: BtnState = .default
 
-    // Icon (nil = library placeholder)
+    // Icon
     var icon: String? = nil
     var iconTintColor: Color? = nil
     var iconDangerTintColor: Color? = nil

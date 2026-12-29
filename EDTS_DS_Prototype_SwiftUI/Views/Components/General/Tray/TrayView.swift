@@ -43,7 +43,7 @@ private struct TrayConfig: Equatable {
     var heightOption: TrayHeightOption = .wrapContent
     var customHeight: Double = 650
 
-    // Appearance (nil = library default)
+    // Appearance
     var bgColor: Color? = nil
     var cornerRadius: Double = 16
     var isHasDragHandle: Bool = true

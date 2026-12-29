@@ -254,7 +254,6 @@ struct ChipGroupView: View {
         }
     }
 
-    /// Applies every style property that EDTSChipGroup lets callers change on each chip.
     private func applyStyle(to chip: inout EDTSChip) {
         chip.textColor = config.textColor
         chip.textColorActive = config.textColorActive
@@ -315,7 +314,6 @@ struct ChipGroupView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct ChipGroupOptionalSlider: View {
 
     let title: String

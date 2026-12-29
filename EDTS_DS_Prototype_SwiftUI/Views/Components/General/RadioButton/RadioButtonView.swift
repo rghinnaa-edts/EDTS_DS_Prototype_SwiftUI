@@ -79,7 +79,7 @@ private struct RadioConfig: Equatable {
     var descColorActive: Color? = nil
     var descColorInactive: Color? = nil
 
-    // Icon (nil on both = default bullet)
+    // Icon
     var iconActive: String? = nil
     var iconInactive: String? = nil
     var iconTintColorActive: Color? = nil
@@ -222,7 +222,6 @@ struct RadioButtonView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct RadioOptionalSlider: View {
 
     let title: String
@@ -247,7 +246,6 @@ private struct RadioOptionalSlider: View {
     }
 }
 
-/// Font style / name / size / weight, shared by title and description.
 private struct RadioFontControls: View {
 
     @Binding var style: RadioFontStyleOption

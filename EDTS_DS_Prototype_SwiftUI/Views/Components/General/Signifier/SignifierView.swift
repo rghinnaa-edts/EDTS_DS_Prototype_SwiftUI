@@ -88,7 +88,7 @@ private struct SignifierConfig: Equatable {
     var paddingLeading: Double = 2
     var paddingTrailing: Double = 2
 
-    // Offset (used when attached via .edtsSignifier)
+    // Offset
     var offsetX: Double = 2.5
     var offsetY: Double = 4.5
 
@@ -208,7 +208,6 @@ struct SignifierView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct SignifierOptionalSlider: View {
 
     let title: String

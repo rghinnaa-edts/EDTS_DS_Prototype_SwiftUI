@@ -28,7 +28,6 @@ private enum TrackerProduct: String, CaseIterable, Identifiable {
     }
 }
 
-/// Maps to the tracker's `Bool?` flags: nil = follow the theme.
 private enum TrackerTriState: String, CaseIterable {
     case themeDefault = "Theme Default"
     case on = "On"
@@ -44,7 +43,7 @@ private enum TrackerTriState: String, CaseIterable {
 }
 
 private enum TrackerBadgeFontStyleOption: String, CaseIterable {
-    case none = "None (name/size/weight)"
+    case none = "None"
     case title = "Title"
     case headline = "Headline"
     case body = "Body"
@@ -293,7 +292,6 @@ struct ProgressTrackerView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct TrackerOptionalSlider: View {
 
     let title: String
@@ -320,7 +318,6 @@ private struct TrackerOptionalSlider: View {
     }
 }
 
-/// Solid color + gradient start / end / orientation, repeated for fill, full track, track, indicator, badge.
 private struct TrackerColorGroup: View {
 
     @Binding var solid: Color?

@@ -319,7 +319,6 @@ struct ToastView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct ToastOptionalSlider: View {
 
     let title: String
@@ -442,7 +441,7 @@ private struct ToastConfigTray: View {
         }
     }
 
-    // MARK: Content (text + font)
+    // MARK: Content
 
     @ViewBuilder
     private var contentSection: some View {
@@ -473,7 +472,7 @@ private struct ToastConfigTray: View {
         }
     }
 
-    // MARK: Style (background, container, border, padding, shadow)
+    // MARK: Style
 
     @ViewBuilder
     private var styleSection: some View {

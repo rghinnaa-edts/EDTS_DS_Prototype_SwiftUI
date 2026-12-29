@@ -58,7 +58,7 @@ private let defaultRadioGroupItems =
 private struct RadioGroupConfig: Equatable {
     var product: RadioGroupProduct
 
-    // Data ("Title|Description" separated by commas)
+    // Data
     var itemsText: String = defaultRadioGroupItems
     var useAttributed: Bool = false
 
@@ -68,7 +68,7 @@ private struct RadioGroupConfig: Equatable {
     var horizontalSpacing: Double = 8
     var verticalSpacing: Double = 8
 
-    // Group padding (nil = ripple bleed of the radio box)
+    // Group padding
     var groupPaddingTop: Double? = nil
     var groupPaddingBottom: Double? = nil
     var groupPaddingLeading: Double? = nil
@@ -233,7 +233,6 @@ struct RadioGroupView: View {
         }
     }
 
-    /// Applies every style property that EDTSRadioGroup lets callers change on each radio button.
     private func applyStyle(to radio: inout EDTSRadioButton) {
         radio.radioButtonState = config.radioState
 
@@ -273,7 +272,6 @@ struct RadioGroupView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct RadioGroupOptionalSlider: View {
 
     let title: String
@@ -298,7 +296,6 @@ private struct RadioGroupOptionalSlider: View {
     }
 }
 
-/// Font style / name / size / weight, shared by title and description.
 private struct RadioGroupFontControls: View {
 
     @Binding var style: RadioGroupFontStyleOption

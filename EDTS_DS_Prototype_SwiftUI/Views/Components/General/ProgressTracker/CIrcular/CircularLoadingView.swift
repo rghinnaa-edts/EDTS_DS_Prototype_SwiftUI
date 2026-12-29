@@ -46,19 +46,19 @@ private struct LoadingConfig {
     var trackPaddingTop: Double = 0
     var trackPaddingBottom: Double = 0
 
-    // Fill (progress arc)
+    // Fill
     var trackFillTintColor: Color? = nil
     var trackFillTintColorStart: Color? = nil
     var trackFillTintColorEnd: Color? = nil
     var trackFillColorOrientation: EDTSGradientOrientation? = nil
 
-    // Track (background ring)
+    // Track
     var trackTintColor: Color? = nil
     var trackTintColorStart: Color? = nil
     var trackTintColorEnd: Color? = nil
     var trackColorOrientation: EDTSGradientOrientation? = nil
 
-    // Inner shadow (nil = library default: opacity 0.10, radius 2, no offset)
+    // Inner shadow
     var trackInnerShadowOpacity: Double? = nil
     var trackInnerShadowRadius: Double? = nil
     var useCustomInnerShadowOffset: Bool = false
@@ -186,7 +186,6 @@ struct CircularLoadingView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct LoadingOptionalSlider: View {
 
     let title: String

@@ -225,7 +225,6 @@ struct CheckboxView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct CheckboxOptionalSlider: View {
 
     let title: String
@@ -250,7 +249,6 @@ private struct CheckboxOptionalSlider: View {
     }
 }
 
-/// Font style / name / size / weight, shared by title and description.
 private struct CheckboxFontControls: View {
 
     @Binding var style: CheckboxFontStyleOption

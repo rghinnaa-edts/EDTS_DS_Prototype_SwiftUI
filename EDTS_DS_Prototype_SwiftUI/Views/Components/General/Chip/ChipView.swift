@@ -256,7 +256,6 @@ struct ChipView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct ChipOptionalSlider: View {
 
     let title: String

@@ -28,7 +28,6 @@ private enum CouponProduct: String, CaseIterable, Identifiable {
     }
 }
 
-/// "Default" passes nil, so the card uses name / size / weight.
 private enum CouponFontStyleOption: String, CaseIterable {
     case libraryDefault = "Default"
     case title = "Title"
@@ -259,7 +258,6 @@ struct CardMyCouponView: View {
 
 // MARK: - Reusable controls
 
-/// Slider for an optional value: off = nil (library default), on = custom value.
 private struct CouponOptionalSlider: View {
 
     let title: String
@@ -284,7 +282,6 @@ private struct CouponOptionalSlider: View {
     }
 }
 
-/// Font style / name / size / weight, shared by title and description.
 private struct CouponFontControls: View {
 
     @Binding var style: CouponFontStyleOption
